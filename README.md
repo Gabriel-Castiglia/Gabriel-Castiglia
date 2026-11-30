@@ -16,7 +16,7 @@ Apps de escritorio libres bajo la licencia GPL-2.0-only, cada una con su instala
 <td><b>Haul</b><br><sub>Videos and music with yt-dlp: paste the links, choose MP4 or MP3, and a queue does the rest.<br>Videos y música con yt-dlp: pegás los enlaces, elegís MP4 o MP3 y una cola hace el resto.</sub></td>
 <td align="center"><a href="https://github.com/Gabriel-Castiglia/haul-windows">✔</a></td>
 <td align="center"><a href="https://github.com/Gabriel-Castiglia/haul">✔</a></td>
-<td align="center">—</td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/haul-linux">✔</a></td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/citadel-windows/main/docs/images/icon.png" width="56" alt="Citadel"></td>
