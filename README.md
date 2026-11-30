@@ -23,7 +23,7 @@ Apps de escritorio libres bajo la licencia GPL-2.0-only, cada una con su instala
 <td><b>Citadel</b><br><sub>Chat with language models running on your own computer, through Ollama.<br>Chat con modelos de lenguaje que corren en tu propia computadora, con Ollama.</sub></td>
 <td align="center"><a href="https://github.com/Gabriel-Castiglia/citadel-windows">✔</a></td>
 <td align="center"><a href="https://github.com/Gabriel-Castiglia/citadel">✔</a></td>
-<td align="center">—</td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/citadel-linux">✔</a></td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/vigia-windows/main/assets/vigia.png" width="56" alt="Vigía"></td>
