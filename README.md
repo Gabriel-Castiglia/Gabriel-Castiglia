@@ -44,6 +44,6 @@ Apps de escritorio libres bajo la licencia GPL-2.0-only, cada una con su instala
 <td><b>Muelle</b><br><sub>A dock: floating with magnification like the Mac's, or a fixed panel like Ubuntu's.<br>Un dock: flotante con ampliación como el de la Mac, o un panel fijo como el de Ubuntu.</sub></td>
 <td align="center"><a href="https://github.com/Gabriel-Castiglia/muelle">✔</a></td>
 <td align="center">—</td>
-<td align="center">—</td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/muelle-linux">✔</a></td>
 </tr>
 </table>
