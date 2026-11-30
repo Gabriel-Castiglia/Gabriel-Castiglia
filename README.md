@@ -1,63 +1,49 @@
 ## Gabriel Castiglia
 
-Free desktop apps for Windows (x64) and macOS (Apple silicon, arm64), under the GPL-2.0-only license. Each one
-comes with an installer and a manual.
+Free desktop apps under the GPL-2.0-only license, each with its installer or package and a manual.<br>
+Apps de escritorio libres bajo la licencia GPL-2.0-only, cada una con su instalador o paquete y su manual.
 
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/vigia-windows/main/assets/vigia.png" width="72" alt="Vigía"></td>
-<td><b>Vigía</b>, a Markdown editor. You format with buttons, see the document as GitHub will show it, and
-the text reloads by itself when another program, such as an AI assistant, changes the file.<br>
-<a href="https://github.com/Gabriel-Castiglia/vigia-windows">Windows</a> · <a href="https://github.com/Gabriel-Castiglia/vigia">macOS</a></td>
+<th></th>
+<th align="left">App</th>
+<th>Windows<br><sub>x64</sub></th>
+<th>macOS<br><sub>Apple silicon</sub></th>
+<th>Linux<br><sub>x86-64 · Debian, Ubuntu, Mint</sub></th>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/forja-windows/main/assets/app256.png" width="72" alt="Forja"></td>
-<td><b>Forja</b> makes strong passwords, passphrases and PINs on your computer and stores them nowhere. In
-English, Spanish and Japanese.<br>
-<a href="https://github.com/Gabriel-Castiglia/forja-windows">Windows</a> · <a href="https://github.com/Gabriel-Castiglia/forja">macOS</a></td>
+<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/haul-windows/main/icono/icono-256.png" width="56" alt="Haul"></td>
+<td><b>Haul</b><br><sub>Videos and music with yt-dlp: paste the links, choose MP4 or MP3, and a queue does the rest.<br>Videos y música con yt-dlp: pegás los enlaces, elegís MP4 o MP3 y una cola hace el resto.</sub></td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/haul-windows">✔</a></td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/haul">✔</a></td>
+<td align="center">—</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/muelle/main/docs/images/icon.png" width="72" alt="Muelle"></td>
-<td><b>Muelle</b>, a dock for Windows: floating with magnification like the Mac's, or a fixed panel like
-Ubuntu's.<br>
-<a href="https://github.com/Gabriel-Castiglia/muelle">Windows</a></td>
+<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/citadel-windows/main/docs/images/icon.png" width="56" alt="Citadel"></td>
+<td><b>Citadel</b><br><sub>Chat with language models running on your own computer, through Ollama.<br>Chat con modelos de lenguaje que corren en tu propia computadora, con Ollama.</sub></td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/citadel-windows">✔</a></td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/citadel">✔</a></td>
+<td align="center">—</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/haul-windows/main/icono/icono-256.png" width="72" alt="Haul"></td>
-<td><b>Haul</b> downloads videos and music with yt-dlp: you paste the links, choose MP4 or MP3, and a queue does
-the rest.<br>
-<a href="https://github.com/Gabriel-Castiglia/haul-windows">Windows</a> · <a href="https://github.com/Gabriel-Castiglia/haul">macOS</a></td>
-</tr>
-</table>
-
-### Español
-
-Apps de escritorio libres para Windows (x64) y macOS (Apple silicon, arm64), bajo la licencia GPL-2.0-only. Cada
-una trae instalador y manual.
-
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/vigia-windows/main/assets/vigia.png" width="72" alt="Vigía"></td>
-<td><b>Vigía</b>, un editor de Markdown. Das formato con botones, ves el documento como lo va a mostrar GitHub
-y el texto se recarga solo cuando otro programa, por ejemplo un asistente de IA, cambia el archivo.<br>
-<a href="https://github.com/Gabriel-Castiglia/vigia-windows">Windows</a> · <a href="https://github.com/Gabriel-Castiglia/vigia">macOS</a></td>
+<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/vigia-windows/main/assets/vigia.png" width="56" alt="Vigía"></td>
+<td><b>Vigía</b><br><sub>Markdown editor: format with buttons, see it as GitHub shows it, live reload when another program changes the file.<br>Editor de Markdown: formato con botones, lo ves como GitHub y se recarga solo si otro programa cambia el archivo.</sub></td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/vigia-windows">✔</a></td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/vigia">✔</a></td>
+<td align="center">—</td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/forja-windows/main/assets/app256.png" width="72" alt="Forja"></td>
-<td><b>Forja</b> hace contraseñas, frases y PIN fuertes en tu computadora y no los guarda en ningún lado. En
-español, inglés y japonés.<br>
-<a href="https://github.com/Gabriel-Castiglia/forja-windows">Windows</a> · <a href="https://github.com/Gabriel-Castiglia/forja">macOS</a></td>
+<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/forja-windows/main/assets/app256.png" width="56" alt="Forja"></td>
+<td><b>Forja</b><br><sub>Strong passwords, passphrases and PINs, made on your computer and stored nowhere.<br>Contraseñas, frases y PIN fuertes, hechos en tu computadora y sin guardarse en ningún lado.</sub></td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/forja-windows">✔</a></td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/forja">✔</a></td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/forja-linux">✔</a></td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/muelle/main/docs/images/icon.png" width="72" alt="Muelle"></td>
-<td><b>Muelle</b>, un dock para Windows: flotante y con ampliación como el de la Mac, o un panel fijo como el
-de Ubuntu.<br>
-<a href="https://github.com/Gabriel-Castiglia/muelle">Windows</a></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/haul-windows/main/icono/icono-256.png" width="72" alt="Haul"></td>
-<td><b>Haul</b> baja videos y música con yt-dlp: pegás los enlaces, elegís MP4 o MP3, y una cola hace el
-resto.<br>
-<a href="https://github.com/Gabriel-Castiglia/haul-windows">Windows</a> · <a href="https://github.com/Gabriel-Castiglia/haul">macOS</a></td>
+<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/muelle/main/docs/images/icon.png" width="56" alt="Muelle"></td>
+<td><b>Muelle</b><br><sub>A dock: floating with magnification like the Mac's, or a fixed panel like Ubuntu's.<br>Un dock: flotante con ampliación como el de la Mac, o un panel fijo como el de Ubuntu.</sub></td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/muelle">✔</a></td>
+<td align="center">—</td>
+<td align="center">—</td>
 </tr>
 </table>
