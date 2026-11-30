@@ -30,7 +30,7 @@ Apps de escritorio libres bajo la licencia GPL-2.0-only, cada una con su instala
 <td><b>Vigía</b><br><sub>Markdown editor: format with buttons, see it as GitHub shows it, live reload when another program changes the file.<br>Editor de Markdown: formato con botones, lo ves como GitHub y se recarga solo si otro programa cambia el archivo.</sub></td>
 <td align="center"><a href="https://github.com/Gabriel-Castiglia/vigia-windows">✔</a></td>
 <td align="center"><a href="https://github.com/Gabriel-Castiglia/vigia">✔</a></td>
-<td align="center">—</td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/vigia-linux">✔</a></td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/forja-windows/main/assets/app256.png" width="56" alt="Forja"></td>
