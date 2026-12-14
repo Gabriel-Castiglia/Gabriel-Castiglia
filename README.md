@@ -7,9 +7,9 @@ Apps de escritorio libres bajo la licencia GPL-2.0-only, cada una con su instala
 <tr>
 <th></th>
 <th align="left">App</th>
-<th width="170">Windows<br><sub>x64</sub></th>
-<th width="170">macOS<br><sub>Apple silicon</sub></th>
-<th width="170">Linux<br><sub>x86-64<br>Debian · Ubuntu · Mint</sub></th>
+<th width="100">Windows<br><sub>x64</sub></th>
+<th width="100">macOS<br><sub>Apple silicon</sub></th>
+<th width="100">Linux<br><sub>x86-64<br>Debian base</sub></th>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/haul-windows/main/icono/icono-256.png" width="56" alt="Haul"></td>
