@@ -46,4 +46,11 @@ Apps de escritorio libres bajo la licencia GPL-2.0-only, cada una con su instala
 <td align="center">—</td>
 <td align="center"><a href="https://github.com/Gabriel-Castiglia/muelle-linux">✔</a></td>
 </tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/Gabriel-Castiglia/faro-windows/main/docs/images/icon_blue.png" width="56" alt="Faro"></td>
+<td><b>Faro</b><br><sub>A desktop widget: how much of your Claude plan is left, on every computer you use.<br>Un widget de escritorio: cuánto te queda de tu plan de Claude, en cada equipo que usás.</sub></td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/faro-windows">✔</a></td>
+<td align="center">—</td>
+<td align="center"><a href="https://github.com/Gabriel-Castiglia/faro-linux">✔</a></td>
+</tr>
 </table>
